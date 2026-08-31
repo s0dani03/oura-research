@@ -1,0 +1,65 @@
+Last updated: 31 August 2026
+
+These Terms of Service apply to the HUSS Oura Research Application operated for academic research purposes at the Hungarian University of Sports Science (HUSS).
+
+1. Purpose of the Application
+
+The application is a non-commercial academic research tool designed to allow authorized research participants to securely provide selected Oura data to the research team through the Oura API.
+
+The application is not intended to provide medical diagnosis, medical treatment or individualized medical advice.
+
+2. Participation
+
+Use of the application is limited to individuals participating in or otherwise authorized to take part in the relevant research project.
+
+Participation in the research and authorization of Oura data access are voluntary unless otherwise specified in the applicable research documentation and consent process.
+
+3. Authorization
+
+Users connect their Oura account through Oura's official authorization system.
+
+The application will access only the categories of Oura data for which the user has granted permission.
+
+Users may revoke their authorization at any time.
+
+4. Use of Data
+
+Data accessed through the application will be used exclusively for the research purposes described in the associated research information and Privacy Policy.
+
+The application will comply with applicable data-protection requirements and the Oura API and MCP Agreement.
+
+5. Oura Services
+
+The application is an independent academic research application and is not an Oura product.
+
+Oura Ring, the Oura App, the Oura API and related services are provided by Oura and are subject to Oura's own terms, policies and availability.
+
+6. No Medical Advice
+
+Information collected or analyzed as part of the research is intended for scientific purposes and must not be considered medical advice, diagnosis or treatment.
+
+Participants should consult an appropriately qualified healthcare professional regarding medical concerns.
+
+7. Disclaimer
+
+The research application is provided for academic research purposes.
+
+To the maximum extent permitted by applicable law, no warranty is made that the application will operate continuously or without interruption.
+
+Third-party services are provided subject to their own terms. To the maximum extent permitted by applicable law, warranties on behalf of third-party service providers, including implied warranties of merchantability, fitness for a particular purpose and non-infringement, are disclaimed.
+
+Third-party service providers shall not be liable through these Terms for consequential, special, punitive or indirect damages arising from use of the research application.
+
+8. Changes
+
+These Terms may be updated when necessary to reflect changes in the research project, applicable law or technical requirements.
+
+The current version will be made available at this URL.
+
+9. Contact
+
+Questions concerning these Terms may be sent to:
+
+Bence Zoltan Molnar
+Hungarian University of Sports Science
+molnar.bence@tf.hu

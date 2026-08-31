@@ -1,0 +1,77 @@
+Last updated: 31 August 2026
+
+This Privacy Policy describes how the HUSS Oura Research Application processes data obtained through the Oura API for academic research purposes.
+
+1. Data Controller
+
+The research is conducted at the Hungarian University of Sports Science (HUSS), Budapest, Hungary.
+
+Contact regarding this application and the processing of Oura data:
+
+Research contact: Bence Zoltan Molnar
+Email: molnar.bence@tf.hu
+
+2. Data We Access
+
+With the participant's explicit authorization, the application may access selected data available through the Oura API, including:
+
+sleep and sleep-stage data;
+daily sleep, activity and readiness information;
+heart rate and heart-rate variability related data;
+workout and activity information;
+blood oxygen (SpO₂) information, where available;
+selected personal information necessary for the research.
+
+Only data necessary for the approved research purpose will be requested.
+
+3. Purpose of Data Processing
+
+Oura data are accessed exclusively for non-commercial academic and scientific research concerning sleep, recovery, physical activity and training-related outcomes.
+
+Data will not be used for advertising, marketing, insurance, employment decisions or other unrelated purposes.
+
+Oura data will not be used to train, fine-tune, develop or improve artificial intelligence or machine-learning models in violation of the Oura API and MCP Agreement.
+
+4. User Consent
+
+Oura data are accessed only after the participant explicitly authorizes the application through Oura's OAuth authorization process.
+
+Participants may refuse access or revoke their authorization at any time.
+
+5. Data Storage and Security
+
+Research data will be stored using appropriate technical and organizational safeguards and will be accessible only to authorized members of the research team.
+
+Where possible, research datasets will use coded or pseudonymized participant identifiers rather than directly identifying information.
+
+6. Data Sharing
+
+Individual-level Oura data will not be sold or used for commercial purposes.
+
+Data may be accessed by authorized members of the research team and may be processed as necessary for the approved research project and in accordance with applicable data-protection requirements.
+
+Scientific publications and presentations will report findings only in aggregate or otherwise non-identifiable form.
+
+7. Data Retention and Deletion
+
+Data will be retained only for as long as necessary for the research purpose and in accordance with applicable institutional, ethical and legal requirements.
+
+Participants may request deletion of data obtained through the Oura API. When such a valid deletion request is received, applicable Oura User Data will be deleted as required by the Oura API and MCP Agreement and applicable law.
+
+8. Withdrawal of Authorization
+
+Participants may revoke the application's access to their Oura data at any time through the relevant Oura account authorization settings or by contacting the research team.
+
+Following withdrawal, no additional Oura data will be collected through the application.
+
+9. Third-Party Service
+
+Oura Ring, the Oura App and the Oura API are provided by Oura. Oura's own processing of personal data is governed by Oura's applicable privacy policies and terms.
+
+10. Contact
+
+Questions concerning this application or the processing of research data may be sent to:
+
+Daniel Sos
+Georgia Institue of Technology
+sdani87@msn.com or dsos3@gatech.edu
